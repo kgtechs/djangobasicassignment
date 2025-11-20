@@ -1,0 +1,17 @@
+Explain in your own simple words, what kind of queries would you like to perform on Students, Courses, or Trainers? - No ChatGPT.
+    courses - what are the courses having tenure more than 5 weeks
+
+    students - How many students reports to rathan
+             - How many students entrolled for python & django course?
+             - How many students who are not active in the system but opted for django course?
+
+    Trainers - List of trainers and their expertise
+
+Explain in your own simple words, if you were building this for a real institute, what feature would you add next? - No ChatGPT.
+    if i were build a real institute, I would add below features
+        - Online recorded classes (recorded video sessions)
+        - functionalities like custom users -> admin, staff, students etc
+        - Payroll system for staff
+        - online ebook
+        - daily blogs
+        - chatbot which provides queries about courses using llm models with defined dataset

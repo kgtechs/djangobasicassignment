@@ -1,0 +1,47 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Training portal | courses</title>
+    <link rel="stylesheet" href="{% static 'css\style.css' %}">
+</head>
+<body>
+    {% include "includes/includes.html" with active='home' %}
+    <h2 style="text-align: center;">Course Details</h2>
+ 
+    <table style="
+        margin: 0 auto; 
+        text-align: center; 
+        border-collapse: collapse;
+        width: 60%;
+    ">
+        <thead>
+            <tr>
+                <th>Course name</th>
+                <th>Duration</th>
+                <th>Course image</th>
+                <th>Description</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            
+            {% for course in courses %}
+                <tr>
+                    <td>{{ course.course_name }}</td>
+                    <td>{{ course.duration }} weeks</td>
+                    {% if course.course_image %}
+                        <td><img src="{{ course.course_image.url }}" alt="course image" width="50" height="50" class="round-circle"></td>
+                    {% else %}
+                        <td>-</td>
+                    {% endif %}
+                    <td>{{ course.description }}</td>
+                </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</body>
+</html>

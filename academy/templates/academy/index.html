@@ -1,0 +1,26 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Training portal | Home</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    
+    {% include "includes/includes.html" with active='home' %}
+    <div style="text-align:center; margin-top:20px;">
+    <h2>Welcome to Training Academy</h2>
+
+    <h3>Training academy details</h3>
+
+    <ul style="display:inline-block; text-align:left;">
+        <li>Total course: {{ course_count }}</li>
+        <li>Total Trainers: {{ trainers }}</li>
+        <li>Total Students: {{ students }}</li>
+    </ul>
+</div>
+
+</body>
+</html>

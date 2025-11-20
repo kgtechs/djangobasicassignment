@@ -1,0 +1,46 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Training portal | Trainers</title>
+    <link rel="stylesheet" href="{% static 'css\style.css' %}">
+</head>
+<body>
+    {% include "includes/includes.html" with active='home' %}
+    <h2 style="text-align: center;">Trainer Details</h2>
+ 
+    <table style="
+        margin: 0 auto; 
+        text-align: center; 
+        border-collapse: collapse;
+        width: 60%;
+    ">
+        <thead>
+            <tr>
+                <th>Full name</th>
+                <th>Expertise</th>
+                <th>Email</th>
+                <th>trainer photo</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            {% for trainer in trainers %}
+                <tr>
+                    <td>{{ trainer.full_name }}</td>
+                    <td>{{ trainer.expertise }}</td>
+                    <td>{{ trainer.email }}</td>
+                    {% if trainer.trainer_photo %}
+                        <td><img src="{{ trainer.trainer_photo.url }}" alt="trainer image" width="50" height="50" class="round-circle"></td>
+                    {% else %}
+                        <td>-</td>
+                    {% endif %}
+                </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</body>
+</html>

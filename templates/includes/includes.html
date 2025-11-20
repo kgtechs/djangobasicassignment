@@ -1,0 +1,19 @@
+<nav>
+  <ul style="display:flex; gap:20px; list-style:none; padding:0; margin:0; justify-content:center;">
+    <li class="{% if active == 'home' %}active{% endif %}">
+      <a href="{% url 'home' %}">Home</a>
+    </li>
+
+    <li class="{% if active == 'courses' %}active{% endif %}">
+      <a href="{% url 'course-details' %}">Courses</a>
+    </li>
+
+    <li class="{% if active == 'trainers' %}active{% endif %}">
+      <a href="{% url 'trainer-details' %}">Trainers</a>
+    </li>
+
+    <li class="{% if active == 'students' %}active{% endif %}">
+      <a href="{% url 'student-details' %}">Students</a>
+    </li>
+  </ul>
+</nav>
